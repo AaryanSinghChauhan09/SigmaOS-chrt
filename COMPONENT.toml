@@ -1,0 +1,17 @@
+[component]
+name = "chrt"
+tier = 1
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Show or change real-time scheduling attributes: SCHED_OTHER/FIFO/RR/BATCH/IDLE/DEADLINE policies, deadline runtime/period params, -p/-a/-R/-v, exec mode (util-linux chrt port)"
+upstream = ["util-linux"]
+
+[contract]
+provides = ["chrt", "sigmaos-chrt", "sched-policy"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "22 tests green; differential vs util-linux 2.41.3 chrt byte-identical stdout/stderr/rc across 46 invocations"
+next_milestone = "none — flag-complete port"
