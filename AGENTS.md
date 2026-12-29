@@ -1,4 +1,4 @@
-# AGENTS.md — chrt
+# AGENTS.md — SigmaOS-chrt
 
 ## Build & Test
 

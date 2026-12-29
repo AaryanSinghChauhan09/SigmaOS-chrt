@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-chrt
+# STATUS — SigmaOS-SigmaOS-chrt
 
 ## Maturity
 
