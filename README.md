@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-chrt
+# SigmaOS-chrt
 
 `chrt` shows or changes the real-time scheduling attributes of a
 process — a faithful port of util-linux `chrt(1)` (2.41 semantics).
