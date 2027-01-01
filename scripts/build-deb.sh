@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: chrt — show or change real-time scheduling attributes
- chrt — show or change real-time scheduling attributes
+ SigmaOS component: chrt — show or change real-time scheduling attributes
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
