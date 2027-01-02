@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [chrt_Wiki](chrt_Wiki.md) — SigmaOS-chrt Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-chrt — Development Plan
 
 ## Fleet
 
