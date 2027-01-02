@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-chrt"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-chrt" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_chrt" \
         "${STAGE}/usr/bin/sigmaos-chrt"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-chrt/copyright"
